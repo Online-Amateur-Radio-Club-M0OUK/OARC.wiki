@@ -4,4 +4,4 @@ If you are interested in contributing to this Wiki please contact Paul - M0TZO o
 
 **Topics**
 * [[Training]]
-* [Digital Radio]
+* [[Digital Radio]]
