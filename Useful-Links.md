@@ -20,8 +20,8 @@
 
 **Random Stuff**
 
-* [https://www.levinecentral.com/ham/grid_square.php](Levine Central - Gridsquare) - Find Gridsquares from Callsigns
+* [https://www.levinecentral.com/ham/grid_square.php](LevineCentral Gridsquare) - Find Gridsquares from Callsigns
 * [https://hamalert.org](HamAlert) - Alerts from various sources to apps, email, etc
 * [http://en.blitzortung.org/live_lightning_maps.php?map=10](Blitzortung) - Network for Lightning and Thunderstorms in Real Time
-* [https://www.amazon.co.uk/dp/B004V9FIVW](Amazon Books - SolderSmoke) - Global Adventures in Wireless Electronics by Bill Meara N2CQR
+* [https://www.amazon.co.uk/dp/B004V9FIVW](Amazon Books) - Soldersmoke, Global Adventures in Wireless Electronics by Bill Meara N2CQR
 * [https://mastodon.radio](mastodon.radio) - Twitter like federated social media network for Ham Radio
