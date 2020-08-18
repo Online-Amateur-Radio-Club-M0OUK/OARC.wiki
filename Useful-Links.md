@@ -1,4 +1,5 @@
-### **Links from Paul MØTZO**
+# Table of Contents
+ - [Training](#training)
 
 **Training**
 
