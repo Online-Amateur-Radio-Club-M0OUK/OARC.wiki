@@ -1,10 +1,8 @@
 ## Table of Contents
 - [Training](#training)
-
 - [Software](#software)
-  -[Log Books](#log-books)
-  -[Online Radio](#online-radio)
-
+  - [Log Books](#log-books)
+  - [Online Radio](#online-radio)
 - [Other Links](#other-links)
 
 --------------------
