@@ -1,25 +1,31 @@
-# Table of Contents
+## Table of Contents
  - [Training](#training)
+ - [Software](#software)
+  -[Log Books](#log-books)
+  -[Online Radio](#online-radio)
+ - [Other Links](#other-links)
 
-**Training**
+--------------------
+
+##Training
 
 * [RSGB Training Syllabus](https://rsgb.org/main/clubs-training/for-trainers/syllabus-2019/)
 * [RSGB Training Books](https://www.rsgbshop.org/acatalog/Online_Catalogue_Training_19.html)
 
-**Software**
+##Software
 
-***Log books***
+###Log books
 
 * [Cloudlog](http://cloudlog.co.uk) - Self hosted Logbook `PHP` `MySQL` `Cloud` `Open Source` `Free`
 * [Log4OM](http://log4om.com) - Fully featured log book software `Windows` `Proprietary` `Free`
 * [Swisslog](http://www.swisslogforwindows.com/) - Fully featured and well integrated logbook. Features digimode and cw interfaces. `Windows` `Proprietary` `Free`
 
-***Online Radio***
+###Online Radio
 
 * [Zello](http://zello.com) - Push to talk walkie talkie app - can be linked to your rig with a panadapter `Cloud` `Proprietary` `Freemium`
 * [Echolink](http://echolink.org) - Amateur Radio over IP. Access to repeaters and nets `Windows` `Propietary` `Free`
 
-**Random Stuff**
+##Other links
 
 * [LevineCentral - Gridsquares](https://www.levinecentral.com/ham/grid_square.php) - Find Gridsquares from Callsigns
 * [HamAlert](https://hamalert.org) - Alerts from various sources to apps, email, etc
