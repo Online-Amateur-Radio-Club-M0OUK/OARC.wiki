@@ -16,7 +16,7 @@
 
 ### Log books
 
-- [Cloudlog](http://cloudlog.co.uk) - Self hosted Logbook `PHP` `MySQL` `Cloud` `Open Source` `Free`
+- [Cloudlog](http://cloudlog.co.uk) - Self hosted Logbook `PHP` `MySQL` `Cloud` `Open Source` `Free` `Subscription`
 - [Log4OM](http://log4om.com) - Fully featured log book software `Windows` `Proprietary` `Free`
 - [Swisslog](http://www.swisslogforwindows.com/) - Fully featured and well integrated logbook. Features digimode and cw interfaces. `Windows` `Proprietary` `Free`
 
