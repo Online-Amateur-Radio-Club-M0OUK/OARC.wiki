@@ -1,34 +1,34 @@
 ## Table of Contents
- - [Training](#training)
- - [Software](#software)
+- [Training](#training)
+- [Software](#software)
   -[Log Books](#log-books)
   -[Online Radio](#online-radio)
- - [Other Links](#other-links)
+- [Other Links](#other-links)
 
 --------------------
 
 ## Training
 
-* [RSGB Training Syllabus](https://rsgb.org/main/clubs-training/for-trainers/syllabus-2019/)
-* [RSGB Training Books](https://www.rsgbshop.org/acatalog/Online_Catalogue_Training_19.html)
+- [RSGB Training Syllabus](https://rsgb.org/main/clubs-training/for-trainers/syllabus-2019/)
+- [RSGB Training Books](https://www.rsgbshop.org/acatalog/Online_Catalogue_Training_19.html)
 
 ## Software
 
 ### Log books
 
-* [Cloudlog](http://cloudlog.co.uk) - Self hosted Logbook `PHP` `MySQL` `Cloud` `Open Source` `Free`
-* [Log4OM](http://log4om.com) - Fully featured log book software `Windows` `Proprietary` `Free`
-* [Swisslog](http://www.swisslogforwindows.com/) - Fully featured and well integrated logbook. Features digimode and cw interfaces. `Windows` `Proprietary` `Free`
+- [Cloudlog](http://cloudlog.co.uk) - Self hosted Logbook `PHP` `MySQL` `Cloud` `Open Source` `Free`
+- [Log4OM](http://log4om.com) - Fully featured log book software `Windows` `Proprietary` `Free`
+- [Swisslog](http://www.swisslogforwindows.com/) - Fully featured and well integrated logbook. Features digimode and cw interfaces. `Windows` `Proprietary` `Free`
 
 ### Online Radio
 
-* [Zello](http://zello.com) - Push to talk walkie talkie app - can be linked to your rig with a panadapter `Cloud` `Proprietary` `Freemium`
-* [Echolink](http://echolink.org) - Amateur Radio over IP. Access to repeaters and nets `Windows` `Propietary` `Free`
+- [Zello](http://zello.com) - Push to talk walkie talkie app - can be linked to your rig with a panadapter `Cloud` `Proprietary` `Freemium`
+- [Echolink](http://echolink.org) - Amateur Radio over IP. Access to repeaters and nets `Windows` `Propietary` `Free`
 
 ## Other links
 
-* [LevineCentral - Gridsquares](https://www.levinecentral.com/ham/grid_square.php) - Find Gridsquares from Callsigns
-* [HamAlert](https://hamalert.org) - Alerts from various sources to apps, email, etc
-* [Blitzortung](http://en.blitzortung.org/live_lightning_maps.php?map=10) - Network for Lightning and Thunderstorms in Real Time
-* [SolderSmoke (Book)](https://www.amazon.co.uk/dp/B004V9FIVW) - Global Adventures in Wireless Electronics by Bill Meara N2CQR
-* [mastodon.radio](https://mastodon.radio) - Twitter like federated social media network for Ham Radio
+- [LevineCentral - Gridsquares](https://www.levinecentral.com/ham/grid_square.php) - Find Gridsquares from Callsigns
+- [HamAlert](https://hamalert.org) - Alerts from various sources to apps, email, etc
+- [Blitzortung](http://en.blitzortung.org/live_lightning_maps.php?map=10) - Network for Lightning and Thunderstorms in Real Time
+- [SolderSmoke (Book)](https://www.amazon.co.uk/dp/B004V9FIVW) - Global Adventures in Wireless Electronics by Bill Meara N2CQR
+- [mastodon.radio](https://mastodon.radio) - Twitter like federated social media network for Ham Radio
