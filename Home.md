@@ -6,3 +6,5 @@ If you are interested in contributing to this Wiki please contact Paul - M0TZO o
 * [[OARC Training]]
 * [[Digital Radio]]
 * [[Self education]]
+* [[Useful Links]] from OARC Discord
+* [[Starter Kit]] recommendations from OARC Discord
