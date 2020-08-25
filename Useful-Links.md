@@ -10,9 +10,12 @@
 --------------------
 ## Organisations
 - [Radio Society of Great Britain](https://rsgb.org/main/)
-- [AMSAT-UK](https://amsat-uk.org/)
-- [RAYNET](https://www.raynet-uk.net/)
-- [UK Microwave group](https://microwavers.org/)
+- [AMSAT-UK](https://amsat-uk.org/) Operating through amateur radio satellites.
+- [RAYNET](https://www.raynet-uk.net/) RAYNET-UK is the UK’s national voluntary communications service provided for the community by licensed radio amateurs.
+- [UK Microwave group](https://microwavers.org/) UK amateur radio microwave group.
+- [British Amateur Television Club](https://batc.org.uk/)
+- [GQRP club](http://www.gqrp.com/) Low power operation.
+- [FISTS CW club](https://fists.co.uk/) Supports the use, preservation and education of Morse code. 
 
 ## Training
 
