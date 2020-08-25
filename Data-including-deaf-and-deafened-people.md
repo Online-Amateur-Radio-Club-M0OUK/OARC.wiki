@@ -9,3 +9,5 @@ Please consider this a very early work in progress, I have yet to add details he
 # Can we offer a service for deaf/deafened people?
 
 # How do we involve the RSGB?
+
+Details from Twitter reply need adding here.
