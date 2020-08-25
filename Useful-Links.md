@@ -4,7 +4,9 @@
 - [Software](#software)
   - [Log Books](#log-books)
   - [Online Radio](#online-radio)
+- [Digital Radio](#digital-radio)
 - [Classified ad sites](#classified-advert-sites)
+- [Repeater groups](repeater-groups)
 - [Other Links](#other-links)
 
 --------------------
@@ -34,15 +36,32 @@
 
 - [Zello](http://zello.com) - Push to talk walkie talkie app - can be linked to your rig with a panadapter `Cloud` `Proprietary` `Freemium`
 - [Echolink](http://echolink.org) - Amateur Radio over IP. Access to repeaters and nets `Windows` `Propietary` `Free`
+- [Web SDR](http://www.websdr.org/) Web based Software Defined Radio list.
+- [QO-100 WebSDR](https://eshail.batc.org.uk/nb) QO-100 narrow band SDR.
+
+## Digital Radio
+- [DMR in the UK](https://www.dmrguide.uk/) An introduction to DMR.
+- [DMR and Pi-Star](https://www.amateurradio.com/configure-a-pi-star-based-multi-network-dmr-hotspot/) Setup instructions for multiple DMR networks on a single Pi-Star hotspot.
+- [DMR+ Talkgroups](https://forum.pistar.uk/viewtopic.php?f=5&t=2730) Details of how the DMR+ talkgroup rewrite rules work in the above config.
 
 ## Classified Advert sites
 - [G3CWI's Amazing Online Flea Market](http://fleamarket.org.uk/)
 - [Ham Radio Deals](https://hamradiodeals.co.uk/)
 
+## Repeater Groups
+- [UK Repeater list](https://ukrepeater.net/repeaterlist1.htm)
+- [Essex Repeater Group](http://www.essexrepeatergroup.org.uk/)
+- [Kent Repeater Group](https://krg.org.uk/)
+- [The Martello Tower Group](http://www.martellotowergroup.com/)
+
 ## Other links
 
-- [LevineCentral - Gridsquares](https://www.levinecentral.com/ham/grid_square.php) - Find Gridsquares from Callsigns
+- [LevineCentral - Gridsquares](https://www.levinecentral.com/ham/grid_square.php) - Find Gridsquares from Callsigns.
+- [Azimuth maps](https://ns6t.net/azimuth/azimuth.html) A maps of locations with your QTH at the centre.
 - [HamAlert](https://hamalert.org) - Alerts from various sources to apps, email, etc
 - [Blitzortung](http://en.blitzortung.org/live_lightning_maps.php?map=10) - Network for Lightning and Thunderstorms in Real Time
 - [SolderSmoke (Book)](https://www.amazon.co.uk/dp/B004V9FIVW) - Global Adventures in Wireless Electronics by Bill Meara N2CQR
 - [mastodon.radio](https://mastodon.radio) - Twitter like federated social media network for Ham Radio
+- [HF propagation](https://worrall.pw/hf-propagation-widget/) widget for Android.
+- [Coverage checker](https://www.ve2dbe.com/rmonline_s.asp)
+- [Kelvedon Hatch Bunker](https://www.gb0snb.com/)
