@@ -7,3 +7,5 @@ Please consider this a very early work in progress, I have yet to add details he
 # How useful can Data be for deaf/deafened people?
 
 # Can we offer a service for deaf/deafened people?
+
+# How do we involve the RSGB?
