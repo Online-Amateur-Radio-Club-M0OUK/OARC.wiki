@@ -79,5 +79,5 @@
 - [Impedance matching](http://g3ynh.info/zdocs/z_matching/index.html)
 - [HEMA](http://www.hema.org.uk/) - Humps Excluding Marilyns Award
 - [SOTA](https://www.sota.org.uk/) - Summits On The Air.
-- [Icom 7300](http://www.g3nrw.net/ic-7300-files/IC-7300%20TechNote%20-%20CI-V%20Controls%20Big%20Picture%20v1.0.pdf))
+- [Icom 7300](http://www.g3nrw.net/ic-7300-files/IC-7300%20TechNote%20-%20CI-V%20Controls%20Big%20Picture%20v1.0.pdf)
 
