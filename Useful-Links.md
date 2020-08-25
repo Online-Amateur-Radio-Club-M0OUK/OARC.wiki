@@ -3,6 +3,7 @@
 - [Software](#software)
   - [Log Books](#log-books)
   - [Online Radio](#online-radio)
+- [Classified ad sites](#classified-ads)
 - [Other Links](#other-links)
 
 --------------------
@@ -24,6 +25,10 @@
 
 - [Zello](http://zello.com) - Push to talk walkie talkie app - can be linked to your rig with a panadapter `Cloud` `Proprietary` `Freemium`
 - [Echolink](http://echolink.org) - Amateur Radio over IP. Access to repeaters and nets `Windows` `Propietary` `Free`
+
+## Classified Advert sites
+- [G3CWI's Amazing Online Flea Market](http://fleamarket.org.uk/)
+- [Ham Radio Deals](https://hamradiodeals.co.uk/)
 
 ## Other links
 
