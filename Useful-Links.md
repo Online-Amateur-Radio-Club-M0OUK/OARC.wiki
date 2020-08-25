@@ -6,7 +6,7 @@
   - [Online Radio](#online-radio)
 - [Digital Radio](#digital-radio)
 - [Classified ad sites](#classified-advert-sites)
-- [Repeater groups](repeater-groups)
+- [Repeaters](repeaters)
 - [Other Links](#other-links)
 
 --------------------
@@ -23,6 +23,9 @@
 
 - [RSGB Training Syllabus](https://rsgb.org/main/clubs-training/for-trainers/syllabus-2019/)
 - [RSGB Training Books](https://www.rsgbshop.org/acatalog/Online_Catalogue_Training_19.html)
+- [G3EFX intermediate](https://www.g3efx.org.uk/the-intermediate-course/)
+- [OARC intermediate](https://www.oarc.uk/index.php/intermediate/)
+- [Intermediate e-learning](https://gm6dx.thinkific.com/courses/GTG-UKI)
 
 ## Software
 
@@ -43,13 +46,17 @@
 - [DMR in the UK](https://www.dmrguide.uk/) An introduction to DMR.
 - [DMR and Pi-Star](https://www.amateurradio.com/configure-a-pi-star-based-multi-network-dmr-hotspot/) Setup instructions for multiple DMR networks on a single Pi-Star hotspot.
 - [DMR+ Talkgroups](https://forum.pistar.uk/viewtopic.php?f=5&t=2730) Details of how the DMR+ talkgroup rewrite rules work in the above config.
+- [CHIRP](https://chirp.danplanet.com/projects/chirp/wiki/Home) A free, open-source tool for programming your amateur radio.
+- [DMR Guide](https://drive.google.com/file/d/1eiaYNR65RJanxnVbXdrWBs4cNG50mqn1/view)
+- [AnyTone tech](http://tiny.cc/AnytoneDMR)
 
 ## Classified Advert sites
 - [G3CWI's Amazing Online Flea Market](http://fleamarket.org.uk/)
 - [Ham Radio Deals](https://hamradiodeals.co.uk/)
 
-## Repeater Groups
+## Repeaters
 - [UK Repeater list](https://ukrepeater.net/repeaterlist1.htm)
+- [Repeater Book](https://www.repeaterbook.com/) With a useful phone app.
 - [Essex Repeater Group](http://www.essexrepeatergroup.org.uk/)
 - [Kent Repeater Group](https://krg.org.uk/)
 - [The Martello Tower Group](http://www.martellotowergroup.com/)
@@ -63,5 +70,14 @@
 - [SolderSmoke (Book)](https://www.amazon.co.uk/dp/B004V9FIVW) - Global Adventures in Wireless Electronics by Bill Meara N2CQR
 - [mastodon.radio](https://mastodon.radio) - Twitter like federated social media network for Ham Radio
 - [HF propagation](https://worrall.pw/hf-propagation-widget/) widget for Android.
+- [PropQuest](http://www.propquest.co.uk/graphs.php?type=live) Live HF propagation.
 - [Coverage checker](https://www.ve2dbe.com/rmonline_s.asp)
+- [RF Line of Sight](https://www.scadacore.com/tools/rf-path/rf-line-of-sight/)
 - [Kelvedon Hatch Bunker](https://www.gb0snb.com/)
+- [Ham Radio Workbench](https://www.hamradioworkbench.com/) Podcast
+- [Do I need planning permission?](https://www.planningportal.co.uk/info/200130/common_projects/48/satellitetv_and_radio_antenna/2)
+- [Impedance matching](http://g3ynh.info/zdocs/z_matching/index.html)
+- [HEMA](http://www.hema.org.uk/) - Humps Excluding Marilyns Award
+- [SOTA](https://www.sota.org.uk/) - Summits On The Air.
+- [Icom 7300](http://www.g3nrw.net/ic-7300-files/IC-7300%20TechNote%20-%20CI-V%20Controls%20Big%20Picture%20v1.0.pdf))
+
