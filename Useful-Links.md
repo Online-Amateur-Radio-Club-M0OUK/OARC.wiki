@@ -6,7 +6,7 @@
   - [Online Radio](#online-radio)
 - [Digital Radio](#digital-radio)
 - [Classified ad sites](#classified-advert-sites)
-- [Repeaters](repeaters)
+- [Repeaters](#repeaters)
 - [Other Links](#other-links)
 
 --------------------
