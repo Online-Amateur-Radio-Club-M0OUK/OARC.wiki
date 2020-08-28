@@ -6,9 +6,9 @@
   - [Online Radio](#online-radio)
 - [Digital Radio](#digital-radio)
 - [Morse Code](#morse-code)
-- [Classified ad sites](#classified-advert-sites)
 - [Repeaters](#repeaters)
 - [Other Links](#other-links)
+- [Classified ad sites](#classified-advert-sites)
 
 --------------------
 ## Organisations
@@ -53,9 +53,6 @@
 
 ## Morse Code
 
-## Classified Advert sites
-- [G3CWI's Amazing Online Flea Market](http://fleamarket.org.uk/)
-- [Ham Radio Deals](https://hamradiodeals.co.uk/)
 
 ## Repeaters
 - [UK Repeater list](https://ukrepeater.net/repeaterlist1.htm)
@@ -84,3 +81,6 @@
 - [SOTA](https://www.sota.org.uk/) - Summits On The Air.
 - [Icom 7300](http://www.g3nrw.net/ic-7300-files/IC-7300%20TechNote%20-%20CI-V%20Controls%20Big%20Picture%20v1.0.pdf)
 
+## Classified Advert sites
+- [G3CWI's Amazing Online Flea Market](http://fleamarket.org.uk/)
+- [Ham Radio Deals](https://hamradiodeals.co.uk/)
