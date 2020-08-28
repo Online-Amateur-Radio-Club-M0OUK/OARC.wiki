@@ -13,3 +13,7 @@ This part of the wiki is essentially a knowledge exchange resource which aims to
 * [GM6DX](https://gm6dx.thinkific.com/courses/GTG-UKI)'s course designed to help you pass your UK Intermediate Amateur Radio License exam.  
 
 ## Full.
+
+# Electronics
+
+* [Solder Smoke](https://www.amazon.co.uk/SolderSmoke-Global-Adventures-Wireless-Electronics/dp/0578053128) is not only a great book on electronics but there's also a [podcast](https://soldersmoke.blogspot.com/) hosted by the author. 
