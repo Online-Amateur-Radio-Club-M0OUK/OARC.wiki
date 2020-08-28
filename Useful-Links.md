@@ -52,7 +52,7 @@
 - [AnyTone tech](http://tiny.cc/AnytoneDMR)
 
 ## Morse Code
-
+- [LIDS](http://lidscw.org/) LIDS is all about encouraging amateur radio operators to try something new, especially if it is CW.
 
 ## Repeaters
 - [UK Repeater list](https://ukrepeater.net/repeaterlist1.htm)
