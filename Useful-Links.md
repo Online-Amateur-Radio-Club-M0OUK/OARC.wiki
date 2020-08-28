@@ -52,7 +52,9 @@
 - [AnyTone tech](http://tiny.cc/AnytoneDMR)
 
 ## Morse Code
+- [CW Forever](http://www.w9rfx.com/Downloads.htm) CW receive trainer for Windows.
 - [LIDS](http://lidscw.org/) LIDS is all about encouraging amateur radio operators to try something new, especially if it is CW.
+- [QRO](https://fkurz.net/ham/qrq.html) Fast CW trainer for Linux, Unix, OSX & windows
 
 ## Repeaters
 - [UK Repeater list](https://ukrepeater.net/repeaterlist1.htm)
