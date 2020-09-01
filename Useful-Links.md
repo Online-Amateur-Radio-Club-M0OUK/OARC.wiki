@@ -75,6 +75,8 @@
 - [PropQuest](http://www.propquest.co.uk/graphs.php?type=live) Live HF propagation.
 - [Coverage checker](https://www.ve2dbe.com/rmonline_s.asp)
 - [RF Line of Sight](https://www.scadacore.com/tools/rf-path/rf-line-of-sight/)
+- [Hey What's That](http://heywhatsthat.com/) RF line of sight tool.
+- [RF coverage mapping](https://www.dxzone.com/catalog/Software/RF_Coverage_Mapping/)
 - [Kelvedon Hatch Bunker](https://www.gb0snb.com/)
 - [Ham Radio Workbench](https://www.hamradioworkbench.com/) Podcast
 - [Do I need planning permission?](https://www.planningportal.co.uk/info/200130/common_projects/48/satellitetv_and_radio_antenna/2)
@@ -82,6 +84,7 @@
 - [HEMA](http://www.hema.org.uk/) - Humps Excluding Marilyns Award
 - [SOTA](https://www.sota.org.uk/) - Summits On The Air.
 - [Icom 7300](http://www.g3nrw.net/ic-7300-files/IC-7300%20TechNote%20-%20CI-V%20Controls%20Big%20Picture%20v1.0.pdf)
+- [Build it - 2m yagi](https://m0ukd.com/homebrew/antennas/144mhz-2m-portable-yagi-vhf-beam-antenna/) 144MHz Portable Yagi VHF Beam Antenna.
 
 ## Classified Advert sites
 - [G3CWI's Amazing Online Flea Market](http://fleamarket.org.uk/)
