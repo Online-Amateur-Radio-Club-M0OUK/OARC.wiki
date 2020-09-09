@@ -1,9 +1,8 @@
 ## Table of Contents
 - [Organisations](#organisations)
 - [Training](#training)
-- [Software](#software)
-  - [Log Books](#log-books)
-  - [Online Radio](#online-radio)
+- [Log Books](#log-books)
+- [Online Radio](#online-radio)
 - [Digital Radio](#digital-radio)
 - [Morse Code](#morse-code)
 - [Repeaters](#repeaters)
@@ -29,22 +28,20 @@
 - [OARC intermediate](https://www.oarc.uk/index.php/intermediate/)
 - [Intermediate e-learning](https://gm6dx.thinkific.com/courses/GTG-UKI)
 
-## Software
-
-### Log books
+## Log books
 
 - [Cloudlog](http://cloudlog.co.uk) - Self hosted Logbook `PHP` `MySQL` `Cloud` `Open Source` `Free` `Subscription`
 - [Log4OM](http://log4om.com) - Fully featured log book software `Windows` `Proprietary` `Free`
 - [Swisslog](http://www.swisslogforwindows.com/) - Fully featured and well integrated logbook. Features digimode and cw interfaces. `Windows` `Proprietary` `Free`
 
-### Online Radio
+## Online Radio
 
 - [Zello](http://zello.com) - Push to talk walkie talkie app - can be linked to your rig with a panadapter `Cloud` `Proprietary` `Freemium`
 - [Echolink](http://echolink.org) - Amateur Radio over IP. Access to repeaters and nets `Windows` `Propietary` `Free`
 - [Web SDR](http://www.websdr.org/) Web based Software Defined Radio list.
 - [QO-100 WebSDR](https://eshail.batc.org.uk/nb) QO-100 narrow band SDR.
 
-### Digital Radio
+## Digital Radio
 - [AnyTone tech](http://tiny.cc/AnytoneDMR)
 - [CHIRP](https://chirp.danplanet.com/projects/chirp/wiki/Home) A free, open-source tool for programming your amateur radio.
 - [DMR in the UK](https://www.dmrguide.uk/) An introduction to DMR.
@@ -52,7 +49,12 @@
 - [DMR+ Talkgroups](https://forum.pistar.uk/viewtopic.php?f=5&t=2730) Details of how the DMR+ talkgroup rewrite rules work in the above config.
 - [DV Scotland](http://dvscotland.net/) Digital Voice repeaters in Scotland.
 - [DMR Guide](https://drive.google.com/file/d/1eiaYNR65RJanxnVbXdrWBs4cNG50mqn1/view)
-- [IPSC2 Dashboards](http://89.185.97.34/bmaster+/#)
+- [DStar Reflectors dashboard](http://www.dstarinfo.com/reflectors.aspx)
+- [IPSC2 Master EU dashboard](http://89.185.97.34/bmaster+/#)
+- [IPSC2-DVScotland dashboard](http://51.141.9.99/ipsc/index.html)
+- [IPSC2-PhoenixE dashboard](http://5.189.166.40/)
+- [IPSC2-PhoenixF dashboard](http://78.129.135.43/ipsc/index.html)
+- [XLX Multi-protocol Gateway Reflector](http://www.bm-dmr.uk/xlx/index.php?show=reflectors)
 
 ### Morse Code
 - [CW Forever](http://www.w9rfx.com/Downloads.htm) CW receive trainer for Windows.
