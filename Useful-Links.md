@@ -45,12 +45,14 @@
 - [QO-100 WebSDR](https://eshail.batc.org.uk/nb) QO-100 narrow band SDR.
 
 ### Digital Radio
+- [AnyTone tech](http://tiny.cc/AnytoneDMR)
+- [CHIRP](https://chirp.danplanet.com/projects/chirp/wiki/Home) A free, open-source tool for programming your amateur radio.
 - [DMR in the UK](https://www.dmrguide.uk/) An introduction to DMR.
 - [DMR and Pi-Star](https://www.amateurradio.com/configure-a-pi-star-based-multi-network-dmr-hotspot/) Setup instructions for multiple DMR networks on a single Pi-Star hotspot.
 - [DMR+ Talkgroups](https://forum.pistar.uk/viewtopic.php?f=5&t=2730) Details of how the DMR+ talkgroup rewrite rules work in the above config.
-- [CHIRP](https://chirp.danplanet.com/projects/chirp/wiki/Home) A free, open-source tool for programming your amateur radio.
+- [DV Scotland](http://dvscotland.net/) Digital Voice repeaters in Scotland.
 - [DMR Guide](https://drive.google.com/file/d/1eiaYNR65RJanxnVbXdrWBs4cNG50mqn1/view)
-- [AnyTone tech](http://tiny.cc/AnytoneDMR)
+- [IPSC2 Dashboards](http://89.185.97.34/bmaster+/#)
 
 ### Morse Code
 - [CW Forever](http://www.w9rfx.com/Downloads.htm) CW receive trainer for Windows.
