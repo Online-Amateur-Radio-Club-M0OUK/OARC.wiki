@@ -56,24 +56,24 @@
 - [IPSC2-PhoenixF dashboard](http://78.129.135.43/ipsc/index.html)
 - [XLX Multi-protocol Gateway Reflector](http://www.bm-dmr.uk/xlx/index.php?show=reflectors)
 
-### Morse Code
+## Morse Code
 - [CW Forever](http://www.w9rfx.com/Downloads.htm) CW receive trainer for Windows.
 - [LIDS](http://lidscw.org/) LIDS is all about encouraging amateur radio operators to try something new, especially if it is CW.
 - [QRO](https://fkurz.net/ham/qrq.html) Fast CW trainer for Linux, Unix, OSX & windows
 
-### Repeaters
+## Repeaters
 - [UK Repeater list](https://ukrepeater.net/repeaterlist1.htm)
 - [Repeater Book](https://www.repeaterbook.com/) With a useful phone app.
 - [Essex Repeater Group](http://www.essexrepeatergroup.org.uk/)
 - [Kent Repeater Group](https://krg.org.uk/)
 - [The Martello Tower Group](http://www.martellotowergroup.com/)
 
-### YouTube
+## YouTube
 
 - [KM4ACK](https://www.youtube.com/c/KM4ACK)
 - [M0MCX](https://www.youtube.com/c/DXCommander) - DX Commander
 
-### Other links
+## Other links
 
 - [LevineCentral - Gridsquares](https://www.levinecentral.com/ham/grid_square.php) - Find Gridsquares from Callsigns.
 - [Azimuth maps](https://ns6t.net/azimuth/azimuth.html) A maps of locations with your QTH at the centre.
@@ -96,6 +96,6 @@
 - [Icom 7300](http://www.g3nrw.net/ic-7300-files/IC-7300%20TechNote%20-%20CI-V%20Controls%20Big%20Picture%20v1.0.pdf)
 - [Build it - 2m yagi](https://m0ukd.com/homebrew/antennas/144mhz-2m-portable-yagi-vhf-beam-antenna/) 144MHz Portable Yagi VHF Beam Antenna.
 
-### Classified Advert sites
+## Classified Advert sites
 - [G3CWI's Amazing Online Flea Market](http://fleamarket.org.uk/)
 - [Ham Radio Deals](https://hamradiodeals.co.uk/)
