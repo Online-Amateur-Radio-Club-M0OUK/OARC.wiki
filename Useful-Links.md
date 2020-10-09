@@ -56,6 +56,13 @@
 - [IPSC2-PhoenixF dashboard](http://78.129.135.43/ipsc/index.html)
 - [XLX Multi-protocol Gateway Reflector](http://www.bm-dmr.uk/xlx/index.php?show=reflectors)
 
+## Data Modes
+- [FT8 Operators Guide](https://www.g4ifb.com/FT8_Hinson_tips_for_HF_DXers.pdf)
+
+### Software
+- [WSJT-X](https://www.physics.princeton.edu/pulsar/k1jt/wsjtx.html) is the OG software for FT8, FT4, JT8 and other low-power data modes developed by K1JT.
+- [fldigi](http://www.w1hkj.com/index.html) is cross-platform software for doing PSK31, RTTY, MFSK and other higher-bandwidth data modes.
+
 ## Morse Code
 - [CW Forever](http://www.w9rfx.com/Downloads.htm) CW receive trainer for Windows.
 - [LIDS](http://lidscw.org/) LIDS is all about encouraging amateur radio operators to try something new, especially if it is CW.
