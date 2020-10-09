@@ -4,6 +4,7 @@
 - [Log Books](#log-books)
 - [Online Radio](#online-radio)
 - [Digital Radio](#digital-radio)
+- [Data Modes](#data-modes)
 - [Morse Code](#morse-code)
 - [Repeaters](#repeaters)
 - [Other Links](#other-links)
