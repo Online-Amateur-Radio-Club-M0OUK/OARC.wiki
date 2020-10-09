@@ -23,8 +23,10 @@
 
 ## Training
 
+- [Cornish Radio Amateur Club Training](https://www.youtube.com/c/CornishRadioAmateurClubTraining)
 - [RSGB Training Syllabus](https://rsgb.org/main/clubs-training/for-trainers/syllabus-2019/)
 - [RSGB Training Books](https://www.rsgbshop.org/acatalog/Online_Catalogue_Training_19.html)
+- [RSGB YouTube](https://www.youtube.com/user/TheRSGB)
 - [G3EFX intermediate](https://www.g3efx.org.uk/the-intermediate-course/)
 - [OARC intermediate](https://www.oarc.uk/index.php/intermediate/)
 - [Intermediate e-learning](https://gm6dx.thinkific.com/courses/GTG-UKI)
@@ -55,6 +57,7 @@
 - [IPSC2-DVScotland dashboard](http://51.141.9.99/ipsc/index.html)
 - [IPSC2-PhoenixE dashboard](http://5.189.166.40/)
 - [IPSC2-PhoenixF dashboard](http://78.129.135.43/ipsc/index.html)
+
 - [XLX Multi-protocol Gateway Reflector](http://www.bm-dmr.uk/xlx/index.php?show=reflectors)
 
 ## Data Modes
@@ -85,12 +88,14 @@
 
 - [LevineCentral - Gridsquares](https://www.levinecentral.com/ham/grid_square.php) - Find Gridsquares from Callsigns.
 - [Azimuth maps](https://ns6t.net/azimuth/azimuth.html) A maps of locations with your QTH at the centre.
+- [Every Circuit](https://everycircuit.com/) Create, simulate, share, and explore electronic circuits!
 - [HamAlert](https://hamalert.org) - Alerts from various sources to apps, email, etc
 - [Blitzortung](http://en.blitzortung.org/live_lightning_maps.php?map=10) - Network for Lightning and Thunderstorms in Real Time
 - [SolderSmoke (Book)](https://www.amazon.co.uk/dp/B004V9FIVW) - Global Adventures in Wireless Electronics by Bill Meara N2CQR
 - [mastodon.radio](https://mastodon.radio) - Twitter like federated social media network for Ham Radio
 - [HF propagation](https://worrall.pw/hf-propagation-widget/) widget for Android.
 - [PropQuest](http://www.propquest.co.uk/graphs.php?type=live) Live HF propagation.
+- [Raspberry-Pi for Ham Radio](https://hamprojects.wordpress.com/2020/09/06/raspberry-pi-for-ham-radio/)
 - [Coverage checker](https://www.ve2dbe.com/rmonline_s.asp)
 - [RF Line of Sight](https://www.scadacore.com/tools/rf-path/rf-line-of-sight/)
 - [Hey What's That](http://heywhatsthat.com/) RF line of sight tool.
