@@ -90,10 +90,12 @@
 - [Azimuth maps](https://ns6t.net/azimuth/azimuth.html) A maps of locations with your QTH at the centre.
 - [Every Circuit](https://everycircuit.com/) Create, simulate, share, and explore electronic circuits!
 - [HamAlert](https://hamalert.org) - Alerts from various sources to apps, email, etc
+- [HamPi](https://github.com/dslotter/HamPi) - Info on the HamPi distro.
 - [Blitzortung](http://en.blitzortung.org/live_lightning_maps.php?map=10) - Network for Lightning and Thunderstorms in Real Time
 - [SolderSmoke (Book)](https://www.amazon.co.uk/dp/B004V9FIVW) - Global Adventures in Wireless Electronics by Bill Meara N2CQR
 - [mastodon.radio](https://mastodon.radio) - Twitter like federated social media network for Ham Radio
 - [HF propagation](https://worrall.pw/hf-propagation-widget/) widget for Android.
+- [Linux User Net](https://kc7nyr.com/linux/) Linux and Amateur Radio site and podcast.
 - [PropQuest](http://www.propquest.co.uk/graphs.php?type=live) Live HF propagation.
 - [Raspberry-Pi for Ham Radio](https://hamprojects.wordpress.com/2020/09/06/raspberry-pi-for-ham-radio/)
 - [Coverage checker](https://www.ve2dbe.com/rmonline_s.asp)
