@@ -1,6 +1,7 @@
 ## Table of Contents
 - [Organisations](#organisations)
 - [Training](#training)
+- [Local Club Recommendations](#Local-Club-Recommendations)
 - [Log Books](#log-books)
 - [Online Radio](#online-radio)
 - [Digital Radio](#digital-radio)
@@ -20,6 +21,16 @@
 - [British Amateur Television Club](https://batc.org.uk/)
 - [GQRP club](http://www.gqrp.com/) Low power operation.
 - [FISTS CW club](https://fists.co.uk/) Supports the use, preservation and education of Morse code. 
+
+## Local Club Recommendations 
+
+Milton Keynes ARS Recommended by M0UKF -  https://www.mkars.org.uk/ 
+Hog's Back ARC Recommended by M5ET - https://hogsback-arc.org.uk/
+Cambridge Hams Recommended by M5ET - http://www.camb-hams.com/
+Thornbury & South Gloucestershire ARC Recommended by MW0RZS 
+Whitton Amateur Radio Group Recommended by Paul M0TZO
+South Yorkshire recommended by Andy G1AW - https://discordapp.com/channels/715554730323083274/716562753350795286/745577340129509438
+Stirling Recommended by 2M0OCC - http://gm6nx.com/
 
 ## Training
 
