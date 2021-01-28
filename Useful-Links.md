@@ -121,6 +121,7 @@
 - [SOTA](https://www.sota.org.uk/) - Summits On The Air.
 - [Icom 7300](http://www.g3nrw.net/ic-7300-files/IC-7300%20TechNote%20-%20CI-V%20Controls%20Big%20Picture%20v1.0.pdf)
 - [Build it - 2m yagi](https://m0ukd.com/homebrew/antennas/144mhz-2m-portable-yagi-vhf-beam-antenna/) 144MHz Portable Yagi VHF Beam Antenna.
+- [Aircraft Scatter](https://airscout.eu) Aircraft scatter software that uses live aircraft data to predict the ability to relay contacts over UHF over a long distance by bouncing signals off aircraft
 
 ## Classified Advert sites
 - [G3CWI's Amazing Online Flea Market](http://fleamarket.org.uk/)
