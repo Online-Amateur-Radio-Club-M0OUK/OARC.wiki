@@ -22,7 +22,7 @@ Navigate to `Settings > Date/Time` in the web interface and set it up as shown b
 
 ## Configure your "Line"
 
-Navigate to `Settings > Lines` in the web interface and select a line that's not in use.
+Navigate to `Settings > Lines` in the web interface and select a line that's not in use. Use the following screenshots as a guide to configuring the line, using your assigned Extension Number and Password:
 
 ### With Encryption
 
