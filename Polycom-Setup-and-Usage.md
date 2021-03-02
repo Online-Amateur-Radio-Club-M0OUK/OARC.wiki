@@ -26,7 +26,7 @@ Navigate to `Settings > Lines` in the web interface and select a line that's not
 
 ### With Encryption
 
-![](https://github.com/Online-Amateur-Radio-Club-M0OUK/OARC/raw/master/wiki/images/polycom/polycom-vvx-450-line-secure.png)
+![](https://github.com/Online-Amateur-Radio-Club-M0OUK/OARC/raw/master/wiki/images/polycom/polycom-vvx-450-line-secure.png | width=500)
 
 ### Without Encryption 
 
