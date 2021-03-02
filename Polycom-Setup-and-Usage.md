@@ -20,6 +20,8 @@ Navigate to `Settings > Date/Time` in the web interface and set it up as shown b
 
 ![](https://github.com/Online-Amateur-Radio-Club-M0OUK/OARC/raw/master/wiki/images/polycom/polycom-vvx-450-date-time.png)
 
+[[https://github.com/Online-Amateur-Radio-Club-M0OUK/OARC/blob/master/wiki/images/polycom/polycom-vvx-450-date-time.png]]
+
 ## Configure your "Line"
 
 Navigate to `Settings > Lines` in the web interface and select a line that's not in use.
