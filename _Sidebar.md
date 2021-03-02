@@ -4,4 +4,4 @@
 
 **PBX**
 * [[PBX Introduction]]
-* [[[[Polycom Setup]]]]
+* [[Polycom Setup]]
