@@ -31,6 +31,8 @@ Navigate to `Account` in the web interface and select an account that's not in u
 ### With Encryption
 
 ![](https://github.com/Online-Amateur-Radio-Club-M0OUK/OARC/raw/master/wiki/images/yealink/yealink-t42g-account-secure.png)
+
+To enforce SRTP click on `Advanced` on the left and set it to Compulsory:
 ![](https://github.com/Online-Amateur-Radio-Club-M0OUK/OARC/raw/master/wiki/images/yealink/yealink-t42g-account-secure-2.png)
 
 ### Without Encryption 
